@@ -7,7 +7,7 @@
   <meta name="description" content="Learn about Kailash Multi Speciality Hospital & E.N.T. Center - Banda's trusted healthcare provider. Formerly Mobuda Nursing Home, now a state-of-the-art multi-specialty facility.">
   <meta name="keywords" content="Kailash hospital about, Mobuda Nursing Home, Banda hospital, healthcare Banda">
   <link rel="icon" type="image/png" href="images/logo.png">
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
   <link rel="stylesheet" href="style.css">
 </head>
@@ -19,7 +19,7 @@
       <div class="top-bar-left">
         <a href="tel:+918601475620"><i class="fas fa-phone-alt"></i> +91 86014 75620</a>
         <a href="mailto:kailshemphig10@gmail.com"><i class="fas fa-envelope"></i> kailshemphig10@gmail.com</a>
-        <span><i class="fas fa-clock"></i> Open 24 Hours</span>
+        <span data-i18n="topbar-hours"><i class="fas fa-clock"></i> Open 24 Hours</span>
       </div>
       <div class="top-bar-right">
         <div class="social-links">
@@ -39,26 +39,26 @@
         <a href="index.html" class="logo">
           <img src="images/logo.png" alt="Kailash Hospital Logo">
           <div class="logo-text">
-            <h1>Kailash Multi Speciality<br>Hospital & E.N.T. Center</h1>
-            <p>FORMERLY MOBUDA NURSING HOME</p>
+            <h1 data-i18n-html="logo-title">Kailash Multi Speciality<br>Hospital & E.N.T. Center</h1>
+            <p data-i18n="logo-subtitle">FORMERLY MOBUDA NURSING HOME</p>
           </div>
         </a>
         <div class="nav-links" id="navLinks">
           <button class="mobile-close-btn" onclick="toggleMenu()">&times;</button>
-          <a href="index.html">Home</a>
-          <a href="about.html" class="active">About Us</a>
+          <a href="index.html" data-i18n="nav-home">Home</a>
+          <a href="about.html" class="active" data-i18n="nav-about">About Us</a>
           <div class="dropdown">
             <a href="services.html">Services <i class="fas fa-chevron-down" style="font-size:0.7rem;margin-left:3px"></i></a>
             <div class="dropdown-menu">
-              <a href="ent-department.html">E.N.T. Department</a>
-              <a href="services.html#surgery">Specialized Surgery</a>
-              <a href="services.html#emergency">Emergency & Critical Care</a>
-              <a href="services.html#diagnostics">Diagnostic Services</a>
+              <a href="ent-department.html" data-i18n="nav-ent">E.N.T. Department</a>
+              <a href="services.html#surgery" data-i18n="nav-surgery">Specialized Surgery</a>
+              <a href="services.html#emergency" data-i18n="nav-emergency-care">Emergency & Critical Care</a>
+              <a href="services.html#diagnostics" data-i18n="nav-diagnostics">Diagnostic Services</a>
             </div>
           </div>
-          <a href="doctors.html">Doctors</a>
-          <a href="contact.html">Contact</a>
-          <a href="tel:+918601475620" class="emergency-btn"><i class="fas fa-phone-alt"></i> Emergency</a>
+          <a href="doctors.html" data-i18n="nav-doctors">Doctors</a>
+          <a href="contact.html" data-i18n="nav-contact">Contact</a>
+          <a href="tel:+918601475620" class="emergency-btn" data-i18n="nav-emergency"><i class="fas fa-phone-alt"></i> Emergency</a>
         </div>
         <button class="mobile-menu-btn" onclick="toggleMenu()" aria-label="Menu">
           <i class="fas fa-bars"></i>
@@ -70,30 +70,30 @@
   <!-- Facilities Marquee -->
   <div class="facilities-bar">
     <div class="marquee">
-      <span class="marquee-item"><i class="fas fa-hospital"></i> 24/7 Emergency</span>
-      <span class="marquee-item"><i class="fas fa-stethoscope"></i> E.N.T. Specialist</span>
-      <span class="marquee-item"><i class="fas fa-heartbeat"></i> ICU & NICU</span>
-      <span class="marquee-item"><i class="fas fa-lungs"></i> Ventilator Support</span>
-      <span class="marquee-item"><i class="fas fa-x-ray"></i> Digital X-Ray</span>
-      <span class="marquee-item"><i class="fas fa-flask"></i> 24hr Pathology Lab</span>
-      <span class="marquee-item"><i class="fas fa-procedures"></i> Modular OT</span>
-      <span class="marquee-item"><i class="fas fa-ambulance"></i> Ambulance Service</span>
-      <span class="marquee-item"><i class="fas fa-pills"></i> 24hr Medical Store</span>
-      <span class="marquee-item"><i class="fas fa-brain"></i> Neurosurgery</span>
-      <span class="marquee-item"><i class="fas fa-bone"></i> Orthopaedics</span>
-      <span class="marquee-item"><i class="fas fa-baby"></i> Paediatric Surgery</span>
-      <span class="marquee-item"><i class="fas fa-hospital"></i> 24/7 Emergency</span>
-      <span class="marquee-item"><i class="fas fa-stethoscope"></i> E.N.T. Specialist</span>
-      <span class="marquee-item"><i class="fas fa-heartbeat"></i> ICU & NICU</span>
-      <span class="marquee-item"><i class="fas fa-lungs"></i> Ventilator Support</span>
-      <span class="marquee-item"><i class="fas fa-x-ray"></i> Digital X-Ray</span>
-      <span class="marquee-item"><i class="fas fa-flask"></i> 24hr Pathology Lab</span>
-      <span class="marquee-item"><i class="fas fa-procedures"></i> Modular OT</span>
-      <span class="marquee-item"><i class="fas fa-ambulance"></i> Ambulance Service</span>
-      <span class="marquee-item"><i class="fas fa-pills"></i> 24hr Medical Store</span>
-      <span class="marquee-item"><i class="fas fa-brain"></i> Neurosurgery</span>
-      <span class="marquee-item"><i class="fas fa-bone"></i> Orthopaedics</span>
-      <span class="marquee-item"><i class="fas fa-baby"></i> Paediatric Surgery</span>
+      <span class="marquee-item" data-i18n="marquee-emergency"><i class="fas fa-hospital"></i> 24/7 Emergency</span>
+      <span class="marquee-item" data-i18n="marquee-ent"><i class="fas fa-stethoscope"></i> E.N.T. Specialist</span>
+      <span class="marquee-item" data-i18n="marquee-icu"><i class="fas fa-heartbeat"></i> ICU & NICU</span>
+      <span class="marquee-item" data-i18n="marquee-ventilator"><i class="fas fa-lungs"></i> Ventilator Support</span>
+      <span class="marquee-item" data-i18n="marquee-xray"><i class="fas fa-x-ray"></i> Digital X-Ray</span>
+      <span class="marquee-item" data-i18n="marquee-pathology"><i class="fas fa-flask"></i> 24hr Pathology Lab</span>
+      <span class="marquee-item" data-i18n="marquee-ot"><i class="fas fa-procedures"></i> Modular OT</span>
+      <span class="marquee-item" data-i18n="marquee-ambulance"><i class="fas fa-ambulance"></i> Ambulance Service</span>
+      <span class="marquee-item" data-i18n="marquee-pharmacy"><i class="fas fa-pills"></i> 24hr Medical Store</span>
+      <span class="marquee-item" data-i18n="marquee-neuro"><i class="fas fa-brain"></i> Neurosurgery</span>
+      <span class="marquee-item" data-i18n="marquee-ortho"><i class="fas fa-bone"></i> Orthopaedics</span>
+      <span class="marquee-item" data-i18n="marquee-paediatric"><i class="fas fa-baby"></i> Paediatric Surgery</span>
+      <span class="marquee-item" data-i18n="marquee-emergency"><i class="fas fa-hospital"></i> 24/7 Emergency</span>
+      <span class="marquee-item" data-i18n="marquee-ent"><i class="fas fa-stethoscope"></i> E.N.T. Specialist</span>
+      <span class="marquee-item" data-i18n="marquee-icu"><i class="fas fa-heartbeat"></i> ICU & NICU</span>
+      <span class="marquee-item" data-i18n="marquee-ventilator"><i class="fas fa-lungs"></i> Ventilator Support</span>
+      <span class="marquee-item" data-i18n="marquee-xray"><i class="fas fa-x-ray"></i> Digital X-Ray</span>
+      <span class="marquee-item" data-i18n="marquee-pathology"><i class="fas fa-flask"></i> 24hr Pathology Lab</span>
+      <span class="marquee-item" data-i18n="marquee-ot"><i class="fas fa-procedures"></i> Modular OT</span>
+      <span class="marquee-item" data-i18n="marquee-ambulance"><i class="fas fa-ambulance"></i> Ambulance Service</span>
+      <span class="marquee-item" data-i18n="marquee-pharmacy"><i class="fas fa-pills"></i> 24hr Medical Store</span>
+      <span class="marquee-item" data-i18n="marquee-neuro"><i class="fas fa-brain"></i> Neurosurgery</span>
+      <span class="marquee-item" data-i18n="marquee-ortho"><i class="fas fa-bone"></i> Orthopaedics</span>
+      <span class="marquee-item" data-i18n="marquee-paediatric"><i class="fas fa-baby"></i> Paediatric Surgery</span>
     </div>
   </div>
 
@@ -101,12 +101,12 @@
   <section class="page-hero">
     <div class="container">
       <nav class="breadcrumb" aria-label="Breadcrumb">
-        <a href="index.html">Home</a>
+        <a href="index.html" data-i18n="nav-home">Home</a>
         <span class="separator"><i class="fas fa-chevron-right"></i></span>
-        <span class="current">About Us</span>
+        <span class="current" data-i18n="about-breadcrumb">About Us</span>
       </nav>
-      <h1>About Kailash Multi Speciality Hospital</h1>
-      <p class="page-hero-subtitle">Banda's trusted healthcare provider — delivering compassionate, advanced medical care to the Bundelkhand region for over a decade.</p>
+      <h1 data-i18n="about-page-title">About Kailash Multi Speciality Hospital</h1>
+      <p class="page-hero-subtitle" data-i18n="about-page-subtitle">Banda's trusted healthcare provider — delivering compassionate, advanced medical care to the Bundelkhand region for over a decade.</p>
     </div>
   </section>
 
@@ -115,16 +115,16 @@
     <div class="container">
       <div class="about-grid">
         <div class="about-content fade-in">
-          <h2>Our Heritage: From Mobuda to Kailash</h2>
-          <p>Kailash Multi Speciality Hospital & E.N.T. Center has its roots in the community-trusted Mobuda Nursing Home. What began as a modest healthcare facility has evolved into a state-of-the-art multi-specialty hospital, bridging the gap between local healthcare needs and metropolitan-level medical technology.</p>
-          <p>Today, we serve the people of Banda and surrounding districts with comprehensive care — from specialized E.N.T. surgeries to critical emergency services, neurosurgery, orthopaedics, gynaecology, and more. Our mission is to ensure that no patient has to travel far for life-saving treatments.</p>
-          <p>Founded on trust, transparency, and clinical excellence, we continue to uphold the legacy of Mobuda Nursing Home while embracing modern advancements in medical science. Our dedicated team of super-specialist doctors, led by Dr. Bhoopendra Singh and team, works round the clock to provide the highest standards of care.</p>
+          <h2 data-i18n="about-heritage-title">Our Heritage: From Mobuda to Kailash</h2>
+          <p data-i18n="about-heritage-p1">Kailash Multi Speciality Hospital & E.N.T. Center has its roots in the community-trusted Mobuda Nursing Home. What began as a modest healthcare facility has evolved into a state-of-the-art multi-specialty hospital, bridging the gap between local healthcare needs and metropolitan-level medical technology.</p>
+          <p data-i18n="about-heritage-p2">Today, we serve the people of Banda and surrounding districts with comprehensive care — from specialized E.N.T. surgeries to critical emergency services, neurosurgery, orthopaedics, gynaecology, and more. Our mission is to ensure that no patient has to travel far for life-saving treatments.</p>
+          <p data-i18n="about-heritage-p3">Founded on trust, transparency, and clinical excellence, we continue to uphold the legacy of Mobuda Nursing Home while embracing modern advancements in medical science. Our dedicated team of super-specialist doctors, led by Dr. Bhoopendra Singh and team, works round the clock to provide the highest standards of care.</p>
         </div>
         <div class="about-image fade-in">
           <img src="images/hospital-building.png" alt="Kailash Multi Speciality Hospital Building">
           <div class="experience-badge">
-            <div class="years">15+</div>
-            <div class="text">Years of<br>Excellence</div>
+            <div class="years" data-i18n="experience-years">15+</div>
+            <div class="text" data-i18n-html="experience-text">Years of<br>Excellence</div>
           </div>
         </div>
       </div>
@@ -135,20 +135,20 @@
   <section class="section mission-vision">
     <div class="container">
       <div class="section-header fade-in">
-        <span class="subtitle">Our Commitment</span>
-        <h2>Mission & Vision</h2>
+        <span class="subtitle" data-i18n="about-commitment">Our Commitment</span>
+        <h2 data-i18n="about-mission-vision">Mission & Vision</h2>
         <div class="divider"></div>
       </div>
       <div class="mission-vision-grid">
         <div class="mission-card fade-in">
           <div class="mission-icon"><i class="fas fa-bullseye"></i></div>
-          <h3>Our Mission</h3>
-          <p>To provide accessible, high-quality, and ethical healthcare to the people of Banda and surrounding districts, ensuring that no patient has to travel far for life-saving treatments.</p>
+          <h3 data-i18n="about-mission-title">Our Mission</h3>
+          <p data-i18n="about-mission-desc">To provide accessible, high-quality, and ethical healthcare to the people of Banda and surrounding districts, ensuring that no patient has to travel far for life-saving treatments.</p>
         </div>
         <div class="mission-card fade-in">
           <div class="mission-icon"><i class="fas fa-eye"></i></div>
-          <h3>Our Vision</h3>
-          <p>To be the most trusted healthcare provider in Uttar Pradesh by continuously upgrading our technology and maintaining the highest standards of medical ethics.</p>
+          <h3 data-i18n="about-vision-title">Our Vision</h3>
+          <p data-i18n="about-vision-desc">To be the most trusted healthcare provider in Uttar Pradesh by continuously upgrading our technology and maintaining the highest standards of medical ethics.</p>
         </div>
       </div>
     </div>
@@ -158,30 +158,30 @@
   <section class="section why-choose">
     <div class="container">
       <div class="section-header fade-in">
-        <span class="subtitle">What Sets Us Apart</span>
-        <h2>Why Choose Us</h2>
+        <span class="subtitle" data-i18n="about-why-subtitle">What Sets Us Apart</span>
+        <h2 data-i18n="about-why-title">Why Choose Us</h2>
         <div class="divider"></div>
       </div>
       <div class="values-grid">
         <div class="value-card fade-in">
           <div class="icon"><i class="fas fa-user-md"></i></div>
-          <h3>Expert Medical Team</h3>
-          <p>Led by Dr. Bhoopendra Singh and our team of super-specialist doctors brings expertise across E.N.T., neurosurgery, orthopaedics, gynaecology, and more.</p>
+          <h3 data-i18n="about-why-team-title">Expert Medical Team</h3>
+          <p data-i18n="about-why-team-desc">Led by Dr. Bhoopendra Singh and our team of super-specialist doctors brings expertise across E.N.T., neurosurgery, orthopaedics, gynaecology, and more.</p>
         </div>
         <div class="value-card fade-in">
           <div class="icon"><i class="fas fa-hospital"></i></div>
-          <h3>Comprehensive Facilities</h3>
-          <p>Modular OT, ICU, NICU, 24/7 diagnostics, digital X-ray, pathology lab, ventilator support, and advanced surgical equipment under one roof.</p>
+          <h3 data-i18n="about-why-facilities-title">Comprehensive Facilities</h3>
+          <p data-i18n="about-why-facilities-desc">Modular OT, ICU, NICU, 24/7 diagnostics, digital X-ray, pathology lab, ventilator support, and advanced surgical equipment under one roof.</p>
         </div>
         <div class="value-card fade-in">
           <div class="icon"><i class="fas fa-ambulance"></i></div>
-          <h3>24/7 Emergency Support</h3>
-          <p>Our trauma team and 24-hour pharmacy ensure that critical care is always available when you need it most.</p>
+          <h3 data-i18n="about-why-emergency-title">24/7 Emergency Support</h3>
+          <p data-i18n="about-why-emergency-desc">Our trauma team and 24-hour pharmacy ensure that critical care is always available when you need it most.</p>
         </div>
         <div class="value-card fade-in">
           <div class="icon"><i class="fas fa-heart"></i></div>
-          <h3>Patient-Centric Environment</h3>
-          <p>4.6-star rating from patients, clean facilities, and cooperative staff dedicated to your comfort and recovery.</p>
+          <h3 data-i18n="about-why-patient-title">Patient-Centric Environment</h3>
+          <p data-i18n="about-why-patient-desc">4.6-star rating from patients, clean facilities, and cooperative staff dedicated to your comfort and recovery.</p>
         </div>
       </div>
     </div>
@@ -192,8 +192,8 @@
     <div class="container">
       <div class="accessibility-content fade-in">
         <div class="accessibility-icon"><i class="fas fa-universal-access"></i></div>
-        <h2>Accessibility</h2>
-        <p>We are committed to making our hospital accessible to all. Our facility features wheelchair-accessible entrances, dedicated parking, and accessible restrooms to ensure comfort and convenience for every patient and visitor.</p>
+        <h2 data-i18n="about-accessibility-title">Accessibility</h2>
+        <p data-i18n="about-accessibility-desc">We are committed to making our hospital accessible to all. Our facility features wheelchair-accessible entrances, dedicated parking, and accessible restrooms to ensure comfort and convenience for every patient and visitor.</p>
       </div>
     </div>
   </section>
@@ -203,12 +203,12 @@
     <div class="container">
       <div class="cta-content">
         <div>
-          <h2>Need Medical Assistance?</h2>
-          <p>Our team is available 24/7 for emergencies. Don't hesitate to reach out.</p>
+          <h2 data-i18n="cta-title">Need Medical Assistance?</h2>
+          <p data-i18n="cta-desc">Our team is available 24/7 for emergencies. Don't hesitate to reach out.</p>
         </div>
         <div class="cta-buttons">
-          <a href="tel:+918601475620" class="btn btn-red"><i class="fas fa-phone-alt"></i> Call Now: +91 86014 75620</a>
-          <a href="contact.html" class="btn btn-green"><i class="fas fa-calendar-check"></i> Book Appointment</a>
+          <a href="tel:+918601475620" class="btn btn-red" data-i18n="cta-call"><i class="fas fa-phone-alt"></i> Call Now: +91 86014 75620</a>
+          <a href="contact.html" class="btn btn-green" data-i18n="cta-appointment"><i class="fas fa-calendar-check"></i> Book Appointment</a>
         </div>
       </div>
     </div>
@@ -222,7 +222,7 @@
           <div class="logo">
             <img src="images/logo.png" alt="Kailash Hospital">
           </div>
-          <p>Kailash Multi Speciality Hospital & E.N.T. Center is a leading healthcare facility in Banda, providing comprehensive medical services with advanced technology and compassionate care.</p>
+          <p data-i18n="footer-desc">Kailash Multi Speciality Hospital & E.N.T. Center is a leading healthcare facility in Banda, providing comprehensive medical services with advanced technology and compassionate care.</p>
           <div class="footer-social">
             <a href="https://www.facebook.com/p/kailash-multi-speciality-hospital-and-ENT-centre-banda-100087263637911/" target="_blank" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
             <a href="https://maps.app.goo.gl/jXzjiLtLHQtF7kyy6" target="_blank" aria-label="Google"><i class="fab fa-google"></i></a>
@@ -230,33 +230,33 @@
           </div>
         </div>
         <div>
-          <h4>Quick Links</h4>
+          <h4 data-i18n="footer-quick-links">Quick Links</h4>
           <ul class="footer-links">
-            <li><a href="index.html"><i class="fas fa-chevron-right" style="font-size:0.7rem"></i> Home</a></li>
-            <li><a href="about.html"><i class="fas fa-chevron-right" style="font-size:0.7rem"></i> About Us</a></li>
-            <li><a href="services.html"><i class="fas fa-chevron-right" style="font-size:0.7rem"></i> Services</a></li>
-            <li><a href="ent-department.html"><i class="fas fa-chevron-right" style="font-size:0.7rem"></i> E.N.T. Department</a></li>
-            <li><a href="doctors.html"><i class="fas fa-chevron-right" style="font-size:0.7rem"></i> Doctors</a></li>
-            <li><a href="contact.html"><i class="fas fa-chevron-right" style="font-size:0.7rem"></i> Contact Us</a></li>
+            <li><a href="index.html" data-i18n="footer-link-home"><i class="fas fa-chevron-right" style="font-size:0.7rem"></i> Home</a></li>
+            <li><a href="about.html" data-i18n="footer-link-about"><i class="fas fa-chevron-right" style="font-size:0.7rem"></i> About Us</a></li>
+            <li><a href="services.html" data-i18n="footer-link-services"><i class="fas fa-chevron-right" style="font-size:0.7rem"></i> Services</a></li>
+            <li><a href="ent-department.html" data-i18n="footer-link-ent"><i class="fas fa-chevron-right" style="font-size:0.7rem"></i> E.N.T. Department</a></li>
+            <li><a href="doctors.html" data-i18n="footer-link-doctors"><i class="fas fa-chevron-right" style="font-size:0.7rem"></i> Doctors</a></li>
+            <li><a href="contact.html" data-i18n="footer-link-contact"><i class="fas fa-chevron-right" style="font-size:0.7rem"></i> Contact Us</a></li>
           </ul>
         </div>
         <div>
-          <h4>Our Services</h4>
+          <h4 data-i18n="footer-our-services">Our Services</h4>
           <ul class="footer-links">
-            <li><a href="ent-department.html"><i class="fas fa-chevron-right" style="font-size:0.7rem"></i> E.N.T. Surgery</a></li>
-            <li><a href="services.html"><i class="fas fa-chevron-right" style="font-size:0.7rem"></i> Neurosurgery</a></li>
-            <li><a href="services.html"><i class="fas fa-chevron-right" style="font-size:0.7rem"></i> Orthopaedics</a></li>
-            <li><a href="services.html"><i class="fas fa-chevron-right" style="font-size:0.7rem"></i> Gynaecology</a></li>
-            <li><a href="services.html"><i class="fas fa-chevron-right" style="font-size:0.7rem"></i> Emergency & ICU</a></li>
-            <li><a href="services.html"><i class="fas fa-chevron-right" style="font-size:0.7rem"></i> Diagnostics</a></li>
+            <li><a href="ent-department.html" data-i18n="footer-svc-ent"><i class="fas fa-chevron-right" style="font-size:0.7rem"></i> E.N.T. Surgery</a></li>
+            <li><a href="services.html" data-i18n="footer-svc-neuro"><i class="fas fa-chevron-right" style="font-size:0.7rem"></i> Neurosurgery</a></li>
+            <li><a href="services.html" data-i18n="footer-svc-ortho"><i class="fas fa-chevron-right" style="font-size:0.7rem"></i> Orthopaedics</a></li>
+            <li><a href="services.html" data-i18n="footer-svc-gynae"><i class="fas fa-chevron-right" style="font-size:0.7rem"></i> Gynaecology</a></li>
+            <li><a href="services.html" data-i18n="footer-svc-emergency"><i class="fas fa-chevron-right" style="font-size:0.7rem"></i> Emergency & ICU</a></li>
+            <li><a href="services.html" data-i18n="footer-svc-diagnostics"><i class="fas fa-chevron-right" style="font-size:0.7rem"></i> Diagnostics</a></li>
           </ul>
         </div>
         <div>
-          <h4>Contact Info</h4>
+          <h4 data-i18n="footer-contact-info">Contact Info</h4>
           <ul class="footer-contact">
             <li>
               <span class="icon"><i class="fas fa-map-marker-alt"></i></span>
-              <span>HIG-10, 01, Indra Nagar Gate No 1, Chilla Road, Banda, UP 210001</span>
+              <span data-i18n="footer-address">HIG-10, 01, Indra Nagar Gate No 1, Chilla Road, Banda, UP 210001</span>
             </li>
             <li>
               <span class="icon"><i class="fas fa-phone-alt"></i></span>
@@ -268,14 +268,14 @@
             </li>
             <li>
               <span class="icon"><i class="fas fa-clock"></i></span>
-              <span>Emergency: 24/7<br>OPD: Mon–Sat, 10AM–2PM</span>
+              <span data-i18n-html="footer-hours">Emergency: 24/7<br>OPD: Mon–Sat, 10AM–2PM</span>
             </li>
           </ul>
         </div>
       </div>
       <div class="footer-bottom">
-        <p>&copy; 2026 Kailash Multi Speciality Hospital & E.N.T. Center, Banda. All rights reserved.</p>
-        <div class="formerly-note">Continuing the trusted legacy of Mobuda Nursing Home with advanced technology.</div>
+        <p data-i18n-html="footer-copyright">&copy; 2026 Kailash Multi Speciality Hospital & E.N.T. Center, Banda. All rights reserved.</p>
+        <div class="formerly-note" data-i18n="footer-legacy">Continuing the trusted legacy of Mobuda Nursing Home with advanced technology.</div>
       </div>
     </div>
   </footer>
@@ -290,6 +290,7 @@
     <i class="fas fa-chevron-up"></i>
   </button>
 
+  <script src="translations.js"></script>
   <script src="script.js"></script>
 </body>
 </html>

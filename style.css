@@ -46,6 +46,10 @@ body {
   overflow-x: hidden;
 }
 
+html[lang="hi"] body {
+  font-family: 'Noto Sans Devanagari', 'Inter', 'Segoe UI', system-ui, sans-serif;
+}
+
 a {
   text-decoration: none;
   color: inherit;

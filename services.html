@@ -7,7 +7,7 @@
   <meta name="description" content="Comprehensive medical services at Kailash Multi Speciality Hospital - ENT Surgery, Neurosurgery, Orthopaedics, Gynaecology, Emergency, ICU, Diagnostics, and more. Banda's trusted healthcare provider.">
   <meta name="keywords" content="hospital services Banda, ENT surgery, neurosurgery, orthopaedics, gynaecology, emergency care, ICU, diagnostics Banda">
   <link rel="icon" type="image/png" href="images/logo.png">
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
   <link rel="stylesheet" href="style.css">
 </head>
@@ -19,7 +19,7 @@
       <div class="top-bar-left">
         <a href="tel:+918601475620"><i class="fas fa-phone-alt"></i> +91 86014 75620</a>
         <a href="mailto:kailshemphig10@gmail.com"><i class="fas fa-envelope"></i> kailshemphig10@gmail.com</a>
-        <span><i class="fas fa-clock"></i> Open 24 Hours</span>
+        <span data-i18n="topbar-hours"><i class="fas fa-clock"></i> Open 24 Hours</span>
       </div>
       <div class="top-bar-right">
         <div class="social-links">
@@ -39,26 +39,26 @@
         <a href="index.html" class="logo">
           <img src="images/logo.png" alt="Kailash Hospital Logo">
           <div class="logo-text">
-            <h1>Kailash Multi Speciality<br>Hospital & E.N.T. Center</h1>
-            <p>FORMERLY MOBUDA NURSING HOME</p>
+            <h1 data-i18n-html="logo-title">Kailash Multi Speciality<br>Hospital & E.N.T. Center</h1>
+            <p data-i18n="logo-subtitle">FORMERLY MOBUDA NURSING HOME</p>
           </div>
         </a>
         <div class="nav-links" id="navLinks">
           <button class="mobile-close-btn" onclick="toggleMenu()">&times;</button>
-          <a href="index.html">Home</a>
-          <a href="about.html">About Us</a>
+          <a href="index.html" data-i18n="nav-home">Home</a>
+          <a href="about.html" data-i18n="nav-about">About Us</a>
           <div class="dropdown">
-            <a href="services.html" class="active">Services <i class="fas fa-chevron-down" style="font-size:0.7rem;margin-left:3px"></i></a>
+            <a href="services.html" class="active" data-i18n-html="nav-services-dropdown">Services <i class="fas fa-chevron-down" style="font-size:0.7rem;margin-left:3px"></i></a>
             <div class="dropdown-menu">
-              <a href="ent-department.html">E.N.T. Department</a>
-              <a href="services.html#surgery">Specialized Surgery</a>
-              <a href="services.html#emergency">Emergency & Critical Care</a>
-              <a href="services.html#diagnostics">Diagnostic Services</a>
+              <a href="ent-department.html" data-i18n="nav-ent">E.N.T. Department</a>
+              <a href="services.html#surgery" data-i18n="nav-surgery">Specialized Surgery</a>
+              <a href="services.html#emergency" data-i18n="nav-emergency-care">Emergency & Critical Care</a>
+              <a href="services.html#diagnostics" data-i18n="nav-diagnostics">Diagnostic Services</a>
             </div>
           </div>
-          <a href="doctors.html">Doctors</a>
-          <a href="contact.html">Contact</a>
-          <a href="tel:+918601475620" class="emergency-btn"><i class="fas fa-phone-alt"></i> Emergency</a>
+          <a href="doctors.html" data-i18n="nav-doctors">Doctors</a>
+          <a href="contact.html" data-i18n="nav-contact">Contact</a>
+          <a href="tel:+918601475620" class="emergency-btn" data-i18n="nav-emergency"><i class="fas fa-phone-alt"></i> Emergency</a>
         </div>
         <button class="mobile-menu-btn" onclick="toggleMenu()" aria-label="Menu">
           <i class="fas fa-bars"></i>
@@ -70,30 +70,30 @@
   <!-- Facilities Marquee -->
   <div class="facilities-bar">
     <div class="marquee">
-      <span class="marquee-item"><i class="fas fa-hospital"></i> 24/7 Emergency</span>
-      <span class="marquee-item"><i class="fas fa-stethoscope"></i> E.N.T. Specialist</span>
-      <span class="marquee-item"><i class="fas fa-heartbeat"></i> ICU & NICU</span>
-      <span class="marquee-item"><i class="fas fa-lungs"></i> Ventilator Support</span>
-      <span class="marquee-item"><i class="fas fa-x-ray"></i> Digital X-Ray</span>
-      <span class="marquee-item"><i class="fas fa-flask"></i> 24hr Pathology Lab</span>
-      <span class="marquee-item"><i class="fas fa-procedures"></i> Modular OT</span>
-      <span class="marquee-item"><i class="fas fa-ambulance"></i> Ambulance Service</span>
-      <span class="marquee-item"><i class="fas fa-pills"></i> 24hr Medical Store</span>
-      <span class="marquee-item"><i class="fas fa-brain"></i> Neurosurgery</span>
-      <span class="marquee-item"><i class="fas fa-bone"></i> Orthopaedics</span>
-      <span class="marquee-item"><i class="fas fa-baby"></i> Paediatric Surgery</span>
-      <span class="marquee-item"><i class="fas fa-hospital"></i> 24/7 Emergency</span>
-      <span class="marquee-item"><i class="fas fa-stethoscope"></i> E.N.T. Specialist</span>
-      <span class="marquee-item"><i class="fas fa-heartbeat"></i> ICU & NICU</span>
-      <span class="marquee-item"><i class="fas fa-lungs"></i> Ventilator Support</span>
-      <span class="marquee-item"><i class="fas fa-x-ray"></i> Digital X-Ray</span>
-      <span class="marquee-item"><i class="fas fa-flask"></i> 24hr Pathology Lab</span>
-      <span class="marquee-item"><i class="fas fa-procedures"></i> Modular OT</span>
-      <span class="marquee-item"><i class="fas fa-ambulance"></i> Ambulance Service</span>
-      <span class="marquee-item"><i class="fas fa-pills"></i> 24hr Medical Store</span>
-      <span class="marquee-item"><i class="fas fa-brain"></i> Neurosurgery</span>
-      <span class="marquee-item"><i class="fas fa-bone"></i> Orthopaedics</span>
-      <span class="marquee-item"><i class="fas fa-baby"></i> Paediatric Surgery</span>
+      <span class="marquee-item" data-i18n="marquee-emergency"><i class="fas fa-hospital"></i> 24/7 Emergency</span>
+      <span class="marquee-item" data-i18n="marquee-ent"><i class="fas fa-stethoscope"></i> E.N.T. Specialist</span>
+      <span class="marquee-item" data-i18n="marquee-icu"><i class="fas fa-heartbeat"></i> ICU & NICU</span>
+      <span class="marquee-item" data-i18n="marquee-ventilator"><i class="fas fa-lungs"></i> Ventilator Support</span>
+      <span class="marquee-item" data-i18n="marquee-xray"><i class="fas fa-x-ray"></i> Digital X-Ray</span>
+      <span class="marquee-item" data-i18n="marquee-pathology"><i class="fas fa-flask"></i> 24hr Pathology Lab</span>
+      <span class="marquee-item" data-i18n="marquee-ot"><i class="fas fa-procedures"></i> Modular OT</span>
+      <span class="marquee-item" data-i18n="marquee-ambulance"><i class="fas fa-ambulance"></i> Ambulance Service</span>
+      <span class="marquee-item" data-i18n="marquee-pharmacy"><i class="fas fa-pills"></i> 24hr Medical Store</span>
+      <span class="marquee-item" data-i18n="marquee-neuro"><i class="fas fa-brain"></i> Neurosurgery</span>
+      <span class="marquee-item" data-i18n="marquee-ortho"><i class="fas fa-bone"></i> Orthopaedics</span>
+      <span class="marquee-item" data-i18n="marquee-paediatric"><i class="fas fa-baby"></i> Paediatric Surgery</span>
+      <span class="marquee-item" data-i18n="marquee-emergency"><i class="fas fa-hospital"></i> 24/7 Emergency</span>
+      <span class="marquee-item" data-i18n="marquee-ent"><i class="fas fa-stethoscope"></i> E.N.T. Specialist</span>
+      <span class="marquee-item" data-i18n="marquee-icu"><i class="fas fa-heartbeat"></i> ICU & NICU</span>
+      <span class="marquee-item" data-i18n="marquee-ventilator"><i class="fas fa-lungs"></i> Ventilator Support</span>
+      <span class="marquee-item" data-i18n="marquee-xray"><i class="fas fa-x-ray"></i> Digital X-Ray</span>
+      <span class="marquee-item" data-i18n="marquee-pathology"><i class="fas fa-flask"></i> 24hr Pathology Lab</span>
+      <span class="marquee-item" data-i18n="marquee-ot"><i class="fas fa-procedures"></i> Modular OT</span>
+      <span class="marquee-item" data-i18n="marquee-ambulance"><i class="fas fa-ambulance"></i> Ambulance Service</span>
+      <span class="marquee-item" data-i18n="marquee-pharmacy"><i class="fas fa-pills"></i> 24hr Medical Store</span>
+      <span class="marquee-item" data-i18n="marquee-neuro"><i class="fas fa-brain"></i> Neurosurgery</span>
+      <span class="marquee-item" data-i18n="marquee-ortho"><i class="fas fa-bone"></i> Orthopaedics</span>
+      <span class="marquee-item" data-i18n="marquee-paediatric"><i class="fas fa-baby"></i> Paediatric Surgery</span>
     </div>
   </div>
 
@@ -101,12 +101,12 @@
   <section class="page-hero">
     <div class="container">
       <nav class="breadcrumb" aria-label="Breadcrumb">
-        <a href="index.html">Home</a>
+        <a href="index.html" data-i18n="nav-home">Home</a>
         <span class="separator"><i class="fas fa-chevron-right"></i></span>
-        <span class="current">Services</span>
+        <span class="current" data-i18n="services-breadcrumb">Services</span>
       </nav>
-      <h1>Our Medical Services</h1>
-      <p class="page-hero-subtitle">Comprehensive healthcare under one roof — from specialized surgeries to 24/7 emergency care, diagnostics, and support services. Your trusted partner in health across the Bundelkhand region.</p>
+      <h1 data-i18n="services-page-title">Our Medical Services</h1>
+      <p class="page-hero-subtitle" data-i18n="services-page-subtitle">Comprehensive healthcare under one roof — from specialized surgeries to 24/7 emergency care, diagnostics, and support services. Your trusted partner in health across the Bundelkhand region.</p>
     </div>
   </section>
 
@@ -114,81 +114,81 @@
   <section class="section" id="surgery">
     <div class="container">
       <div class="section-header fade-in">
-        <span class="subtitle">Surgical Excellence</span>
-        <h2>Specialized Surgery</h2>
-        <p>Advanced surgical care across multiple specialties with state-of-the-art equipment and experienced specialists.</p>
+        <span class="subtitle" data-i18n="svc-surgery-subtitle">Surgical Excellence</span>
+        <h2 data-i18n="svc-surgery-title">Specialized Surgery</h2>
+        <p data-i18n="svc-surgery-desc">Advanced surgical care across multiple specialties with state-of-the-art equipment and experienced specialists.</p>
         <div class="divider"></div>
       </div>
       <div class="services-detailed-grid">
         <div class="service-detailed-card fade-in">
           <div class="card-header">
             <div class="card-icon green"><i class="fas fa-ear-listen"></i></div>
-            <h3>E.N.T. Surgery</h3>
+            <h3 data-i18n="svc-ent-surgery-title">E.N.T. Surgery</h3>
           </div>
-          <p>Specialized ear, nose, and throat surgeries with advanced micro-ear procedures and endoscopic sinus surgery.</p>
+          <p data-i18n="svc-ent-surgery-desc">Specialized ear, nose, and throat surgeries with advanced micro-ear procedures and endoscopic sinus surgery.</p>
           <ul>
-            <li>Ear, nose, throat surgeries</li>
-            <li>Micro-ear procedures</li>
-            <li>Endoscopic sinus surgery</li>
+            <li data-i18n="svc-ent-li1">Ear, nose, throat surgeries</li>
+            <li data-i18n="svc-ent-li2">Micro-ear procedures</li>
+            <li data-i18n="svc-ent-li3">Endoscopic sinus surgery</li>
           </ul>
-          <a href="ent-department.html" class="learn-more">Learn More <i class="fas fa-arrow-right"></i></a>
+          <a href="ent-department.html" class="learn-more" data-i18n="learn-more">Learn More <i class="fas fa-arrow-right"></i></a>
         </div>
         <div class="service-detailed-card fade-in">
           <div class="card-header">
             <div class="card-icon blue"><i class="fas fa-brain"></i></div>
-            <h3>Neurosurgery</h3>
+            <h3 data-i18n="svc-neuro-surgery-title">Neurosurgery</h3>
           </div>
-          <p>Advanced care for brain and spinal conditions with modern diagnostic equipment and surgical expertise.</p>
+          <p data-i18n="svc-neuro-surgery-desc">Advanced care for brain and spinal conditions with modern diagnostic equipment and surgical expertise.</p>
           <ul>
-            <li>Brain surgery</li>
-            <li>Spinal conditions</li>
-            <li>Modern diagnostic equipment</li>
+            <li data-i18n="svc-neuro-li1">Brain surgery</li>
+            <li data-i18n="svc-neuro-li2">Spinal conditions</li>
+            <li data-i18n="svc-neuro-li3">Modern diagnostic equipment</li>
           </ul>
         </div>
         <div class="service-detailed-card fade-in">
           <div class="card-header">
             <div class="card-icon gold"><i class="fas fa-bone"></i></div>
-            <h3>Orthopaedics & Spine</h3>
+            <h3 data-i18n="svc-ortho-surgery-title">Orthopaedics & Spine</h3>
           </div>
-          <p>Complete orthopaedic care including trauma management, joint replacement, and spine surgery.</p>
+          <p data-i18n="svc-ortho-surgery-desc">Complete orthopaedic care including trauma management, joint replacement, and spine surgery.</p>
           <ul>
-            <li>Trauma management</li>
-            <li>Joint replacement</li>
-            <li>Spine surgery</li>
-            <li>C-ARM guided procedures</li>
+            <li data-i18n="svc-ortho-li1">Trauma management</li>
+            <li data-i18n="svc-ortho-li2">Joint replacement</li>
+            <li data-i18n="svc-ortho-li3">Spine surgery</li>
+            <li data-i18n="svc-ortho-li4">C-ARM guided procedures</li>
           </ul>
         </div>
         <div class="service-detailed-card fade-in">
           <div class="card-header">
             <div class="card-icon purple"><i class="fas fa-baby"></i></div>
-            <h3>Paediatric Surgery</h3>
+            <h3 data-i18n="svc-paediatric-title">Paediatric Surgery</h3>
           </div>
-          <p>Specialized surgical care for children with expertise in paediatric conditions and procedures.</p>
+          <p data-i18n="svc-paediatric-desc">Specialized surgical care for children with expertise in paediatric conditions and procedures.</p>
           <ul>
-            <li>Child-focused surgical care</li>
-            <li>Paediatric conditions</li>
+            <li data-i18n="svc-paediatric-li1">Child-focused surgical care</li>
+            <li data-i18n="svc-paediatric-li2">Paediatric conditions</li>
           </ul>
         </div>
         <div class="service-detailed-card fade-in">
           <div class="card-header">
             <div class="card-icon red"><i class="fas fa-ribbon"></i></div>
-            <h3>Cancer Surgery / Oncology</h3>
+            <h3 data-i18n="svc-cancer-title">Cancer Surgery / Oncology</h3>
           </div>
-          <p>Comprehensive treatment for head & neck tumors and other oncological conditions.</p>
+          <p data-i18n="svc-cancer-desc">Comprehensive treatment for head & neck tumors and other oncological conditions.</p>
           <ul>
-            <li>Head & neck tumors</li>
-            <li>Comprehensive cancer treatment</li>
+            <li data-i18n="svc-cancer-li1">Head & neck tumors</li>
+            <li data-i18n="svc-cancer-li2">Comprehensive cancer treatment</li>
           </ul>
         </div>
         <div class="service-detailed-card fade-in">
           <div class="card-header">
             <div class="card-icon teal"><i class="fas fa-tooth"></i></div>
-            <h3>Dental Surgery</h3>
+            <h3 data-i18n="svc-dental-title">Dental Surgery</h3>
           </div>
-          <p>Complete dental surgical services for all your oral health needs.</p>
+          <p data-i18n="svc-dental-desc">Complete dental surgical services for all your oral health needs.</p>
           <ul>
-            <li>Dental surgical procedures</li>
-            <li>Complete oral care</li>
+            <li data-i18n="svc-dental-li1">Dental surgical procedures</li>
+            <li data-i18n="svc-dental-li2">Complete oral care</li>
           </ul>
         </div>
       </div>
@@ -199,46 +199,46 @@
   <section class="section">
     <div class="container">
       <div class="section-header fade-in">
-        <span class="subtitle">Primary Care</span>
-        <h2>General & Internal Medicine</h2>
-        <p>Comprehensive medical care for a wide range of health conditions.</p>
+        <span class="subtitle" data-i18n="svc-general-subtitle">Primary Care</span>
+        <h2 data-i18n="svc-general-title">General & Internal Medicine</h2>
+        <p data-i18n="svc-general-desc">Comprehensive medical care for a wide range of health conditions.</p>
         <div class="divider"></div>
       </div>
       <div class="services-detailed-grid">
         <div class="service-detailed-card fade-in">
           <div class="card-header">
             <div class="card-icon green"><i class="fas fa-stethoscope"></i></div>
-            <h3>General Physician</h3>
+            <h3 data-i18n="svc-gp-title">General Physician</h3>
           </div>
-          <p>Expert primary care for common ailments, health check-ups, and preventive care.</p>
+          <p data-i18n="svc-gp-desc">Expert primary care for common ailments, health check-ups, and preventive care.</p>
           <ul>
-            <li>Health check-ups</li>
-            <li>Common ailments</li>
-            <li>Preventive care</li>
+            <li data-i18n="svc-gp-li1">Health check-ups</li>
+            <li data-i18n="svc-gp-li2">Common ailments</li>
+            <li data-i18n="svc-gp-li3">Preventive care</li>
           </ul>
         </div>
         <div class="service-detailed-card fade-in">
           <div class="card-header">
             <div class="card-icon blue"><i class="fas fa-vial"></i></div>
-            <h3>Diabetology & Endocrinology</h3>
+            <h3 data-i18n="svc-diabetes-title">Diabetology & Endocrinology</h3>
           </div>
-          <p>Specialized care for diabetes, thyroid, and hormonal disorders.</p>
+          <p data-i18n="svc-diabetes-desc">Specialized care for diabetes, thyroid, and hormonal disorders.</p>
           <ul>
-            <li>Diabetes management</li>
-            <li>Thyroid care</li>
-            <li>Hormonal disorders</li>
+            <li data-i18n="svc-diabetes-li1">Diabetes management</li>
+            <li data-i18n="svc-diabetes-li2">Thyroid care</li>
+            <li data-i18n="svc-diabetes-li3">Hormonal disorders</li>
           </ul>
         </div>
         <div class="service-detailed-card fade-in">
           <div class="card-header">
             <div class="card-icon red"><i class="fas fa-heartbeat"></i></div>
-            <h3>Critical Care Management</h3>
+            <h3 data-i18n="svc-critical-title">Critical Care Management</h3>
           </div>
-          <p>Intensive care for critically ill patients with round-the-clock monitoring.</p>
+          <p data-i18n="svc-critical-desc">Intensive care for critically ill patients with round-the-clock monitoring.</p>
           <ul>
-            <li>ICU care</li>
-            <li>24/7 monitoring</li>
-            <li>Critical illness management</li>
+            <li data-i18n="svc-critical-li1">ICU care</li>
+            <li data-i18n="svc-critical-li2">24/7 monitoring</li>
+            <li data-i18n="svc-critical-li3">Critical illness management</li>
           </ul>
         </div>
       </div>
@@ -249,44 +249,44 @@
   <section class="section">
     <div class="container">
       <div class="section-header fade-in">
-        <span class="subtitle">Family Care</span>
-        <h2>Women & Child Care</h2>
-        <p>Dedicated care for mothers and children with experienced specialists.</p>
+        <span class="subtitle" data-i18n="svc-women-subtitle">Family Care</span>
+        <h2 data-i18n="svc-women-section-title">Women & Child Care</h2>
+        <p data-i18n="svc-women-section-desc">Dedicated care for mothers and children with experienced specialists.</p>
         <div class="divider"></div>
       </div>
       <div class="services-detailed-grid">
         <div class="service-detailed-card fade-in">
           <div class="card-header">
             <div class="card-icon purple"><i class="fas fa-female"></i></div>
-            <h3>Obstetrics & Gynaecology</h3>
+            <h3 data-i18n="svc-obgyn-title">Obstetrics & Gynaecology</h3>
           </div>
-          <p>Led by Dr. Sushma (MBBS, MD) — Expert in women's health, high-risk pregnancies, and gynaecological surgeries.</p>
+          <p data-i18n="svc-obgyn-desc">Led by Dr. Sushma (MBBS, MD) — Expert in women's health, high-risk pregnancies, and gynaecological surgeries.</p>
           <ul>
-            <li>Prenatal care</li>
-            <li>High-risk pregnancies</li>
-            <li>Gynaecological surgeries</li>
+            <li data-i18n="svc-obgyn-li1">Prenatal care</li>
+            <li data-i18n="svc-obgyn-li2">High-risk pregnancies</li>
+            <li data-i18n="svc-obgyn-li3">Gynaecological surgeries</li>
           </ul>
         </div>
         <div class="service-detailed-card fade-in">
           <div class="card-header">
             <div class="card-icon teal"><i class="fas fa-baby"></i></div>
-            <h3>Neonatal Intensive Care / NICU</h3>
+            <h3 data-i18n="svc-nicu-title">Neonatal Intensive Care / NICU</h3>
           </div>
-          <p>Specialized care for newborns requiring intensive medical attention.</p>
+          <p data-i18n="svc-nicu-desc">Specialized care for newborns requiring intensive medical attention.</p>
           <ul>
-            <li>Newborn intensive care</li>
-            <li>Premature baby care</li>
+            <li data-i18n="svc-nicu-li1">Newborn intensive care</li>
+            <li data-i18n="svc-nicu-li2">Premature baby care</li>
           </ul>
         </div>
         <div class="service-detailed-card fade-in">
           <div class="card-header">
             <div class="card-icon gold"><i class="fas fa-child"></i></div>
-            <h3>Paediatrics</h3>
+            <h3 data-i18n="svc-paed-title">Paediatrics</h3>
           </div>
-          <p>Comprehensive paediatric care for children of all ages.</p>
+          <p data-i18n="svc-paed-desc">Comprehensive paediatric care for children of all ages.</p>
           <ul>
-            <li>Child health</li>
-            <li>Paediatric consultations</li>
+            <li data-i18n="svc-paed-li1">Child health</li>
+            <li data-i18n="svc-paed-li2">Paediatric consultations</li>
           </ul>
         </div>
       </div>
@@ -297,45 +297,45 @@
   <section class="section" id="emergency">
     <div class="container">
       <div class="section-header fade-in">
-        <span class="subtitle">Always Here for You</span>
-        <h2>Emergency & Critical Care</h2>
-        <p>Round-the-clock emergency services and critical care when you need it most.</p>
+        <span class="subtitle" data-i18n="svc-emerg-subtitle">Always Here for You</span>
+        <h2 data-i18n="svc-emerg-title">Emergency & Critical Care</h2>
+        <p data-i18n="svc-emerg-desc">Round-the-clock emergency services and critical care when you need it most.</p>
         <div class="divider"></div>
       </div>
       <div class="services-detailed-grid">
         <div class="service-detailed-card fade-in">
           <div class="card-header">
             <div class="card-icon red"><i class="fas fa-ambulance"></i></div>
-            <h3>24/7 Emergency & Trauma</h3>
+            <h3 data-i18n="svc-trauma-title">24/7 Emergency & Trauma</h3>
           </div>
-          <p>Immediate care for emergencies and trauma with a dedicated team available round the clock.</p>
+          <p data-i18n="svc-trauma-desc">Immediate care for emergencies and trauma with a dedicated team available round the clock.</p>
           <ul>
-            <li>24/7 emergency care</li>
-            <li>Trauma management</li>
-            <li>Rapid response team</li>
+            <li data-i18n="svc-trauma-li1">24/7 emergency care</li>
+            <li data-i18n="svc-trauma-li2">Trauma management</li>
+            <li data-i18n="svc-trauma-li3">Rapid response team</li>
           </ul>
         </div>
         <div class="service-detailed-card fade-in">
           <div class="card-header">
             <div class="card-icon blue"><i class="fas fa-heartbeat"></i></div>
-            <h3>ICU with Ventilator Support</h3>
+            <h3 data-i18n="svc-icu-title">ICU with Ventilator Support</h3>
           </div>
-          <p>Fully equipped ICU with ventilator support for critically ill patients.</p>
+          <p data-i18n="svc-icu-desc">Fully equipped ICU with ventilator support for critically ill patients.</p>
           <ul>
-            <li>Ventilator support</li>
-            <li>Intensive monitoring</li>
-            <li>Critical care specialists</li>
+            <li data-i18n="svc-icu-li1">Ventilator support</li>
+            <li data-i18n="svc-icu-li2">Intensive monitoring</li>
+            <li data-i18n="svc-icu-li3">Critical care specialists</li>
           </ul>
         </div>
         <div class="service-detailed-card fade-in">
           <div class="card-header">
             <div class="card-icon green"><i class="fas fa-truck-medical"></i></div>
-            <h3>Ambulance Service</h3>
+            <h3 data-i18n="svc-ambulance-title">Ambulance Service</h3>
           </div>
-          <p>Emergency ambulance service for quick transport to the hospital.</p>
+          <p data-i18n="svc-ambulance-desc">Emergency ambulance service for quick transport to the hospital.</p>
           <ul>
-            <li>24/7 ambulance</li>
-            <li>Quick response</li>
+            <li data-i18n="svc-ambulance-li1">24/7 ambulance</li>
+            <li data-i18n="svc-ambulance-li2">Quick response</li>
           </ul>
         </div>
       </div>
@@ -346,65 +346,65 @@
   <section class="section" id="diagnostics">
     <div class="container">
       <div class="section-header fade-in">
-        <span class="subtitle">Accurate Diagnosis</span>
-        <h2>Diagnostic Services</h2>
-        <p>State-of-the-art diagnostic facilities for accurate and timely results.</p>
+        <span class="subtitle" data-i18n="svc-diag-subtitle">Accurate Diagnosis</span>
+        <h2 data-i18n="svc-diag-title">Diagnostic Services</h2>
+        <p data-i18n="svc-diag-desc">State-of-the-art diagnostic facilities for accurate and timely results.</p>
         <div class="divider"></div>
       </div>
       <div class="services-detailed-grid">
         <div class="service-detailed-card fade-in">
           <div class="card-header">
             <div class="card-icon blue"><i class="fas fa-x-ray"></i></div>
-            <h3>Digital X-Ray</h3>
+            <h3 data-i18n="svc-xray-title">Digital X-Ray</h3>
           </div>
-          <p>Modern digital X-ray imaging for quick and accurate radiological diagnosis.</p>
+          <p data-i18n="svc-xray-desc">Modern digital X-ray imaging for quick and accurate radiological diagnosis.</p>
           <ul>
-            <li>Digital imaging</li>
-            <li>Quick results</li>
+            <li data-i18n="svc-xray-li1">Digital imaging</li>
+            <li data-i18n="svc-xray-li2">Quick results</li>
           </ul>
         </div>
         <div class="service-detailed-card fade-in">
           <div class="card-header">
             <div class="card-icon purple"><i class="fas fa-flask"></i></div>
-            <h3>24-Hour Pathology Lab</h3>
+            <h3 data-i18n="svc-pathology-title">24-Hour Pathology Lab</h3>
           </div>
-          <p>Round-the-clock pathology laboratory for blood tests and other investigations.</p>
+          <p data-i18n="svc-pathology-desc">Round-the-clock pathology laboratory for blood tests and other investigations.</p>
           <ul>
-            <li>Blood tests</li>
-            <li>24-hour availability</li>
+            <li data-i18n="svc-pathology-li1">Blood tests</li>
+            <li data-i18n="svc-pathology-li2">24-hour availability</li>
           </ul>
         </div>
         <div class="service-detailed-card fade-in">
           <div class="card-header">
             <div class="card-icon red"><i class="fas fa-heart"></i></div>
-            <h3>ECG</h3>
+            <h3 data-i18n="svc-ecg-title">ECG</h3>
           </div>
-          <p>Electrocardiogram services for heart health monitoring.</p>
+          <p data-i18n="svc-ecg-desc">Electrocardiogram services for heart health monitoring.</p>
           <ul>
-            <li>Heart monitoring</li>
-            <li>ECG tests</li>
+            <li data-i18n="svc-ecg-li1">Heart monitoring</li>
+            <li data-i18n="svc-ecg-li2">ECG tests</li>
           </ul>
         </div>
         <div class="service-detailed-card fade-in">
           <div class="card-header">
             <div class="card-icon green"><i class="fas fa-ear-listen"></i></div>
-            <h3>Audiometry / Hearing Tests</h3>
+            <h3 data-i18n="svc-audio-title">Audiometry / Hearing Tests</h3>
           </div>
-          <p>Comprehensive hearing assessment and audiometry services.</p>
+          <p data-i18n="svc-audio-desc">Comprehensive hearing assessment and audiometry services.</p>
           <ul>
-            <li>Hearing tests</li>
-            <li>Audiometry</li>
+            <li data-i18n="svc-audio-li1">Hearing tests</li>
+            <li data-i18n="svc-audio-li2">Audiometry</li>
           </ul>
         </div>
         <div class="service-detailed-card fade-in">
           <div class="card-header">
             <div class="card-icon teal"><i class="fas fa-microscope"></i></div>
-            <h3>Endoscopy</h3>
+            <h3 data-i18n="svc-endoscopy-title">Endoscopy</h3>
           </div>
-          <p>Endoscopic procedures for diagnostic and therapeutic purposes.</p>
+          <p data-i18n="svc-endoscopy-desc">Endoscopic procedures for diagnostic and therapeutic purposes.</p>
           <ul>
-            <li>Gastrointestinal endoscopy</li>
-            <li>Diagnostic procedures</li>
+            <li data-i18n="svc-endoscopy-li1">Gastrointestinal endoscopy</li>
+            <li data-i18n="svc-endoscopy-li2">Diagnostic procedures</li>
           </ul>
         </div>
       </div>
@@ -415,43 +415,43 @@
   <section class="section">
     <div class="container">
       <div class="section-header fade-in">
-        <span class="subtitle">Patient Support</span>
-        <h2>Support Services</h2>
-        <p>Additional services to support your recovery and convenience.</p>
+        <span class="subtitle" data-i18n="svc-support-subtitle">Patient Support</span>
+        <h2 data-i18n="svc-support-title">Support Services</h2>
+        <p data-i18n="svc-support-desc">Additional services to support your recovery and convenience.</p>
         <div class="divider"></div>
       </div>
       <div class="services-detailed-grid">
         <div class="service-detailed-card fade-in">
           <div class="card-header">
             <div class="card-icon green"><i class="fas fa-walking"></i></div>
-            <h3>Physiotherapy</h3>
+            <h3 data-i18n="svc-physio-title">Physiotherapy</h3>
           </div>
-          <p>Rehabilitation and physiotherapy services for recovery and mobility.</p>
+          <p data-i18n="svc-physio-desc">Rehabilitation and physiotherapy services for recovery and mobility.</p>
           <ul>
-            <li>Rehabilitation</li>
-            <li>Mobility therapy</li>
+            <li data-i18n="svc-physio-li1">Rehabilitation</li>
+            <li data-i18n="svc-physio-li2">Mobility therapy</li>
           </ul>
         </div>
         <div class="service-detailed-card fade-in">
           <div class="card-header">
             <div class="card-icon blue"><i class="fas fa-pills"></i></div>
-            <h3>24-Hour Medical Store / Pharmacy</h3>
+            <h3 data-i18n="svc-store-title">24-Hour Medical Store / Pharmacy</h3>
           </div>
-          <p>In-house pharmacy open 24 hours for your medication needs.</p>
+          <p data-i18n="svc-store-desc">In-house pharmacy open 24 hours for your medication needs.</p>
           <ul>
-            <li>24/7 pharmacy</li>
-            <li>Prescription medicines</li>
+            <li data-i18n="svc-store-li1">24/7 pharmacy</li>
+            <li data-i18n="svc-store-li2">Prescription medicines</li>
           </ul>
         </div>
         <div class="service-detailed-card fade-in">
           <div class="card-header">
             <div class="card-icon gold"><i class="fas fa-utensils"></i></div>
-            <h3>In-house Canteen</h3>
+            <h3 data-i18n="svc-canteen-title">In-house Canteen</h3>
           </div>
-          <p>Convenient in-house canteen for patients and visitors.</p>
+          <p data-i18n="svc-canteen-desc">Convenient in-house canteen for patients and visitors.</p>
           <ul>
-            <li>Meals for patients</li>
-            <li>Visitor refreshments</li>
+            <li data-i18n="svc-canteen-li1">Meals for patients</li>
+            <li data-i18n="svc-canteen-li2">Visitor refreshments</li>
           </ul>
         </div>
       </div>
@@ -463,12 +463,12 @@
     <div class="container">
       <div class="cta-content">
         <div>
-          <h2>Consult a Specialist Now</h2>
-          <p>Our team is available 24/7 for emergencies. Book an appointment or call us today.</p>
+          <h2 data-i18n="svc-cta-title">Consult a Specialist Now</h2>
+          <p data-i18n="svc-cta-desc">Our team is available 24/7 for emergencies. Book an appointment or call us today.</p>
         </div>
         <div class="cta-buttons">
-          <a href="tel:+918601475620" class="btn btn-red"><i class="fas fa-phone-alt"></i> Call Now: +91 86014 75620</a>
-          <a href="contact.html" class="btn btn-green"><i class="fas fa-calendar-check"></i> Book Appointment</a>
+          <a href="tel:+918601475620" class="btn btn-red" data-i18n="cta-call"><i class="fas fa-phone-alt"></i> Call Now: +91 86014 75620</a>
+          <a href="contact.html" class="btn btn-green" data-i18n="cta-appointment"><i class="fas fa-calendar-check"></i> Book Appointment</a>
         </div>
       </div>
     </div>
@@ -482,7 +482,7 @@
           <div class="logo">
             <img src="images/logo.png" alt="Kailash Hospital">
           </div>
-          <p>Kailash Multi Speciality Hospital & E.N.T. Center is a leading healthcare facility in Banda, providing comprehensive medical services with advanced technology and compassionate care.</p>
+          <p data-i18n="footer-desc">Kailash Multi Speciality Hospital & E.N.T. Center is a leading healthcare facility in Banda, providing comprehensive medical services with advanced technology and compassionate care.</p>
           <div class="footer-social">
             <a href="https://www.facebook.com/p/kailash-multi-speciality-hospital-and-ENT-centre-banda-100087263637911/" target="_blank" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
             <a href="https://maps.app.goo.gl/jXzjiLtLHQtF7kyy6" target="_blank" aria-label="Google"><i class="fab fa-google"></i></a>
@@ -490,33 +490,33 @@
           </div>
         </div>
         <div>
-          <h4>Quick Links</h4>
+          <h4 data-i18n="footer-quick-links">Quick Links</h4>
           <ul class="footer-links">
-            <li><a href="index.html"><i class="fas fa-chevron-right" style="font-size:0.7rem"></i> Home</a></li>
-            <li><a href="about.html"><i class="fas fa-chevron-right" style="font-size:0.7rem"></i> About Us</a></li>
-            <li><a href="services.html"><i class="fas fa-chevron-right" style="font-size:0.7rem"></i> Services</a></li>
-            <li><a href="ent-department.html"><i class="fas fa-chevron-right" style="font-size:0.7rem"></i> E.N.T. Department</a></li>
-            <li><a href="doctors.html"><i class="fas fa-chevron-right" style="font-size:0.7rem"></i> Doctors</a></li>
-            <li><a href="contact.html"><i class="fas fa-chevron-right" style="font-size:0.7rem"></i> Contact Us</a></li>
+            <li><a href="index.html" data-i18n="nav-home"><i class="fas fa-chevron-right" style="font-size:0.7rem"></i> Home</a></li>
+            <li><a href="about.html" data-i18n="nav-about"><i class="fas fa-chevron-right" style="font-size:0.7rem"></i> About Us</a></li>
+            <li><a href="services.html" data-i18n="nav-services"><i class="fas fa-chevron-right" style="font-size:0.7rem"></i> Services</a></li>
+            <li><a href="ent-department.html" data-i18n="nav-ent"><i class="fas fa-chevron-right" style="font-size:0.7rem"></i> E.N.T. Department</a></li>
+            <li><a href="doctors.html" data-i18n="nav-doctors"><i class="fas fa-chevron-right" style="font-size:0.7rem"></i> Doctors</a></li>
+            <li><a href="contact.html" data-i18n="nav-contact-us"><i class="fas fa-chevron-right" style="font-size:0.7rem"></i> Contact Us</a></li>
           </ul>
         </div>
         <div>
-          <h4>Our Services</h4>
+          <h4 data-i18n="footer-our-services">Our Services</h4>
           <ul class="footer-links">
-            <li><a href="ent-department.html"><i class="fas fa-chevron-right" style="font-size:0.7rem"></i> E.N.T. Surgery</a></li>
-            <li><a href="services.html#surgery"><i class="fas fa-chevron-right" style="font-size:0.7rem"></i> Neurosurgery</a></li>
-            <li><a href="services.html#surgery"><i class="fas fa-chevron-right" style="font-size:0.7rem"></i> Orthopaedics</a></li>
-            <li><a href="services.html"><i class="fas fa-chevron-right" style="font-size:0.7rem"></i> Gynaecology</a></li>
-            <li><a href="services.html#emergency"><i class="fas fa-chevron-right" style="font-size:0.7rem"></i> Emergency & ICU</a></li>
-            <li><a href="services.html#diagnostics"><i class="fas fa-chevron-right" style="font-size:0.7rem"></i> Diagnostics</a></li>
+            <li><a href="ent-department.html" data-i18n="footer-svc-ent"><i class="fas fa-chevron-right" style="font-size:0.7rem"></i> E.N.T. Surgery</a></li>
+            <li><a href="services.html#surgery" data-i18n="footer-svc-neuro"><i class="fas fa-chevron-right" style="font-size:0.7rem"></i> Neurosurgery</a></li>
+            <li><a href="services.html#surgery" data-i18n="footer-svc-ortho"><i class="fas fa-chevron-right" style="font-size:0.7rem"></i> Orthopaedics</a></li>
+            <li><a href="services.html" data-i18n="footer-svc-gynae"><i class="fas fa-chevron-right" style="font-size:0.7rem"></i> Gynaecology</a></li>
+            <li><a href="services.html#emergency" data-i18n="footer-svc-emergency"><i class="fas fa-chevron-right" style="font-size:0.7rem"></i> Emergency & ICU</a></li>
+            <li><a href="services.html#diagnostics" data-i18n="footer-svc-diagnostics"><i class="fas fa-chevron-right" style="font-size:0.7rem"></i> Diagnostics</a></li>
           </ul>
         </div>
         <div>
-          <h4>Contact Info</h4>
+          <h4 data-i18n="footer-contact-info">Contact Info</h4>
           <ul class="footer-contact">
             <li>
               <span class="icon"><i class="fas fa-map-marker-alt"></i></span>
-              <span>HIG-10, 01, Indra Nagar Gate No 1, Chilla Road, Banda, UP 210001</span>
+              <span data-i18n="footer-address">HIG-10, 01, Indra Nagar Gate No 1, Chilla Road, Banda, UP 210001</span>
             </li>
             <li>
               <span class="icon"><i class="fas fa-phone-alt"></i></span>
@@ -528,14 +528,14 @@
             </li>
             <li>
               <span class="icon"><i class="fas fa-clock"></i></span>
-              <span>Emergency: 24/7<br>OPD: Mon–Sat, 10AM–2PM</span>
+              <span data-i18n-html="footer-hours">Emergency: 24/7<br>OPD: Mon–Sat, 10AM–2PM</span>
             </li>
           </ul>
         </div>
       </div>
       <div class="footer-bottom">
-        <p>&copy; 2026 Kailash Multi Speciality Hospital & E.N.T. Center, Banda. All rights reserved.</p>
-        <div class="formerly-note">Continuing the trusted legacy of Mobuda Nursing Home with advanced technology.</div>
+        <p data-i18n-html="footer-copyright">&copy; 2026 Kailash Multi Speciality Hospital & E.N.T. Center, Banda. All rights reserved.</p>
+        <div class="formerly-note" data-i18n="footer-legacy">Continuing the trusted legacy of Mobuda Nursing Home with advanced technology.</div>
       </div>
     </div>
   </footer>
@@ -550,6 +550,7 @@
     <i class="fas fa-chevron-up"></i>
   </button>
 
+  <script src="translations.js"></script>
   <script src="script.js"></script>
 </body>
 </html>

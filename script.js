@@ -104,26 +104,28 @@ document.addEventListener('DOMContentLoaded', function () {
     var department = form.querySelector('#department');
     var message = form.querySelector('#message');
 
+    var t = (typeof translations !== 'undefined' && translations[currentLang]) || {};
+
     if (!name.value.trim() || !phone.value.trim()) {
-      showFormMessage('Please fill in all required fields.', 'error');
+      showFormMessage(t['form-required'] || 'Please fill in all required fields.', 'error');
       return;
     }
 
     var phoneRegex = /^[+]?[\d\s-]{10,15}$/;
     if (!phoneRegex.test(phone.value.trim())) {
-      showFormMessage('Please enter a valid phone number.', 'error');
+      showFormMessage(t['form-phone-invalid'] || 'Please enter a valid phone number.', 'error');
       return;
     }
 
     if (email.value.trim()) {
       var emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
       if (!emailRegex.test(email.value.trim())) {
-        showFormMessage('Please enter a valid email address.', 'error');
+        showFormMessage(t['form-email-invalid'] || 'Please enter a valid email address.', 'error');
         return;
       }
     }
 
-    var whatsappMsg = 'Hello, I would like to book an appointment.';
+    var whatsappMsg = t['whatsapp-greeting'] || 'Hello, I would like to book an appointment.';
     whatsappMsg += '\n\nName: ' + name.value.trim();
     whatsappMsg += '\nPhone: ' + phone.value.trim();
     if (email.value.trim()) whatsappMsg += '\nEmail: ' + email.value.trim();
@@ -134,7 +136,7 @@ document.addEventListener('DOMContentLoaded', function () {
       'https://wa.me/918601475620?text=' + encodeURIComponent(whatsappMsg);
 
     showFormMessage(
-      'Thank you! Redirecting you to WhatsApp to confirm your inquiry...',
+      t['form-success'] || 'Thank you! Redirecting you to WhatsApp to confirm your inquiry...',
       'success'
     );
 
@@ -172,19 +174,67 @@ document.addEventListener('DOMContentLoaded', function () {
   }
 })();
 
-// ===== Language Toggle Placeholder =====
-function toggleLanguage() {
-  var btn = document.querySelector('.lang-toggle');
-  if (!btn) return;
+// ===== Language Toggle =====
+var currentLang = localStorage.getItem('lang') || 'en';
 
-  if (btn.textContent.trim().indexOf('हिंदी') === 0) {
-    btn.textContent = 'English / हिंदी';
-    showLangToast('हिंदी भाषा जल्द उपलब्ध होगी (Hindi coming soon)');
-  } else {
-    btn.textContent = 'हिंदी / English';
-    showLangToast('English language selected');
+function applyTranslations(lang) {
+  if (typeof translations === 'undefined') return;
+  var t = translations[lang];
+  if (!t) return;
+
+  document.querySelectorAll('[data-i18n]').forEach(function (el) {
+    var key = el.getAttribute('data-i18n');
+    if (!t[key]) return;
+    var allIcons = el.querySelectorAll('i.fas, i.fab');
+    if (allIcons.length > 0) {
+      var clones = [];
+      allIcons.forEach(function (ic) { clones.push(ic.cloneNode(true)); });
+      var firstChild = el.firstChild;
+      var leadingIcon = firstChild && firstChild.nodeType === 1 && firstChild.tagName === 'I';
+      el.textContent = '';
+      if (leadingIcon) {
+        el.appendChild(clones[0]);
+        el.appendChild(document.createTextNode(' ' + t[key] + ' '));
+        for (var ci = 1; ci < clones.length; ci++) el.appendChild(clones[ci]);
+      } else {
+        el.appendChild(document.createTextNode(t[key] + ' '));
+        clones.forEach(function (c) { el.appendChild(c); });
+      }
+    } else {
+      el.textContent = t[key];
+    }
+  });
+
+  document.querySelectorAll('[data-i18n-html]').forEach(function (el) {
+    var key = el.getAttribute('data-i18n-html');
+    if (t[key]) el.innerHTML = t[key];
+  });
+
+  document.querySelectorAll('[data-i18n-placeholder]').forEach(function (el) {
+    var key = el.getAttribute('data-i18n-placeholder');
+    if (t[key]) el.placeholder = t[key];
+  });
+
+  document.documentElement.lang = lang === 'hi' ? 'hi' : 'en';
+
+  var btn = document.querySelector('.lang-toggle');
+  if (btn) {
+    btn.textContent = lang === 'hi' ? 'English / हिंदी' : 'हिंदी / English';
   }
 }
+
+function toggleLanguage() {
+  currentLang = currentLang === 'en' ? 'hi' : 'en';
+  localStorage.setItem('lang', currentLang);
+  applyTranslations(currentLang);
+  showLangToast(currentLang === 'hi' ? 'हिंदी भाषा चयनित' : 'English language selected');
+}
+
+document.addEventListener('DOMContentLoaded', function () {
+  if (currentLang !== 'en') {
+    applyTranslations(currentLang);
+  }
+});
 
 function showLangToast(msg) {
   var existing = document.querySelector('.lang-toast');
