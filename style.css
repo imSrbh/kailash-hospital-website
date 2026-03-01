@@ -250,7 +250,8 @@ img {
   50% { box-shadow: 0 0 0 10px rgba(192, 57, 43, 0); }
 }
 
-.mobile-menu-btn {
+.mobile-menu-btn,
+.mobile-close-btn {
   display: none;
   background: none;
   border: none;
