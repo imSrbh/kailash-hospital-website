@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Doctors | Kailash Multi Speciality Hospital & E.N.T. Center, Banda</title>
+  <meta name="description" content="Meet our medical team at Kailash Multi Speciality Hospital. Expert ENT specialists, gynaecologists, orthopaedic surgeons, neurosurgeons, and paediatric surgeons in Banda.">
+  <meta name="keywords" content="Kailash hospital doctors, ENT specialist Banda, Dr Bhoopendra Singh, Dr Sushma, Banda hospital doctors">
+  <link rel="icon" type="image/png" href="images/logo.png">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Top Bar -->
+  <div class="top-bar">
+    <div class="container">
+      <div class="top-bar-left">
+        <a href="tel:+918601475620"><i class="fas fa-phone-alt"></i> +91 86014 75620</a>
+        <a href="mailto:kailshemphig10@gmail.com"><i class="fas fa-envelope"></i> kailshemphig10@gmail.com</a>
+        <span><i class="fas fa-clock"></i> Open 24 Hours</span>
+      </div>
+      <div class="top-bar-right">
+        <div class="social-links">
+          <a href="https://www.facebook.com/p/kailash-multi-speciality-hospital-and-ENT-centre-banda-100087263637911/" target="_blank" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="https://maps.app.goo.gl/jXzjiLtLHQtF7kyy6" target="_blank" aria-label="Google Maps"><i class="fab fa-google"></i></a>
+          <a href="https://www.justdial.com/Banda/Kailash-Multi-Speciality-Hospital-Indra-Nagar-Gate-No-1-Indira-Nagar/9999PX519-X519-180310150033-A9S9_BZDET" target="_blank" aria-label="JustDial"><i class="fas fa-star"></i></a>
+        </div>
+        <button class="lang-toggle" onclick="toggleLanguage()">हिंदी / English</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="container">
+      <nav class="navbar">
+        <a href="index.html" class="logo">
+          <img src="images/logo.png" alt="Kailash Hospital Logo">
+          <div class="logo-text">
+            <h1>Kailash Multi Speciality<br>Hospital & E.N.T. Center</h1>
+            <p>FORMERLY MOBUDA NURSING HOME</p>
+          </div>
+        </a>
+        <div class="nav-links" id="navLinks">
+          <button class="mobile-close-btn" onclick="toggleMenu()">&times;</button>
+          <a href="index.html">Home</a>
+          <a href="about.html">About Us</a>
+          <div class="dropdown">
+            <a href="services.html">Services <i class="fas fa-chevron-down" style="font-size:0.7rem;margin-left:3px"></i></a>
+            <div class="dropdown-menu">
+              <a href="ent-department.html">E.N.T. Department</a>
+              <a href="services.html#surgery">Specialized Surgery</a>
+              <a href="services.html#emergency">Emergency & Critical Care</a>
+              <a href="services.html#diagnostics">Diagnostic Services</a>
+            </div>
+          </div>
+          <a href="doctors.html" class="active">Doctors</a>
+          <a href="contact.html">Contact</a>
+          <a href="tel:+918601475620" class="emergency-btn"><i class="fas fa-phone-alt"></i> Emergency</a>
+        </div>
+        <button class="mobile-menu-btn" onclick="toggleMenu()" aria-label="Menu">
+          <i class="fas fa-bars"></i>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Facilities Marquee -->
+  <div class="facilities-bar">
+    <div class="marquee">
+      <span class="marquee-item"><i class="fas fa-hospital"></i> 24/7 Emergency</span>
+      <span class="marquee-item"><i class="fas fa-stethoscope"></i> E.N.T. Specialist</span>
+      <span class="marquee-item"><i class="fas fa-heartbeat"></i> ICU & NICU</span>
+      <span class="marquee-item"><i class="fas fa-lungs"></i> Ventilator Support</span>
+      <span class="marquee-item"><i class="fas fa-x-ray"></i> Digital X-Ray</span>
+      <span class="marquee-item"><i class="fas fa-flask"></i> 24hr Pathology Lab</span>
+      <span class="marquee-item"><i class="fas fa-procedures"></i> Modular OT</span>
+      <span class="marquee-item"><i class="fas fa-ambulance"></i> Ambulance Service</span>
+      <span class="marquee-item"><i class="fas fa-pills"></i> 24hr Medical Store</span>
+      <span class="marquee-item"><i class="fas fa-brain"></i> Neurosurgery</span>
+      <span class="marquee-item"><i class="fas fa-bone"></i> Orthopaedics</span>
+      <span class="marquee-item"><i class="fas fa-baby"></i> Paediatric Surgery</span>
+      <span class="marquee-item"><i class="fas fa-hospital"></i> 24/7 Emergency</span>
+      <span class="marquee-item"><i class="fas fa-stethoscope"></i> E.N.T. Specialist</span>
+      <span class="marquee-item"><i class="fas fa-heartbeat"></i> ICU & NICU</span>
+      <span class="marquee-item"><i class="fas fa-lungs"></i> Ventilator Support</span>
+      <span class="marquee-item"><i class="fas fa-x-ray"></i> Digital X-Ray</span>
+      <span class="marquee-item"><i class="fas fa-flask"></i> 24hr Pathology Lab</span>
+      <span class="marquee-item"><i class="fas fa-procedures"></i> Modular OT</span>
+      <span class="marquee-item"><i class="fas fa-ambulance"></i> Ambulance Service</span>
+      <span class="marquee-item"><i class="fas fa-pills"></i> 24hr Medical Store</span>
+      <span class="marquee-item"><i class="fas fa-brain"></i> Neurosurgery</span>
+      <span class="marquee-item"><i class="fas fa-bone"></i> Orthopaedics</span>
+      <span class="marquee-item"><i class="fas fa-baby"></i> Paediatric Surgery</span>
+    </div>
+  </div>
+
+  <!-- Page Hero -->
+  <section class="page-hero">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="index.html">Home</a>
+        <span class="separator"><i class="fas fa-chevron-right"></i></span>
+        <span class="current">Our Doctors</span>
+      </nav>
+      <h1>Our Medical Team</h1>
+      <p class="page-hero-subtitle">Experienced specialists dedicated to your health and well-being. Meet our doctors who bring expertise and compassion to every patient.</p>
+    </div>
+  </section>
+
+  <!-- Doctors Grid -->
+  <section class="section">
+    <div class="container">
+      <div class="doctors-grid">
+        <div class="doctor-card fade-in">
+          <div class="doctor-image" style="background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);">
+            <i class="fas fa-user-md"></i>
+          </div>
+          <div class="doctor-info">
+            <h3>Dr. Bhoopendra Singh</h3>
+            <div class="specialty">E.N.T. Specialist</div>
+            <div class="qualification">MBBS, MS (ENT)</div>
+            <p>Former Senior Surgeon & Associate Professor. Renowned for empathetic approach and expertise in ear, nose, throat, and head & neck surgical procedures. Highly rated by patients.</p>
+          </div>
+        </div>
+        <div class="doctor-card fade-in">
+          <div class="doctor-image" style="background: linear-gradient(135deg, #8e24aa, #ab47bc);">
+            <i class="fas fa-user-md"></i>
+          </div>
+          <div class="doctor-info">
+            <h3>Dr. Sushma</h3>
+            <div class="specialty">Obstetrics & Gynaecology</div>
+            <div class="qualification">MBBS, MD</div>
+            <p>Senior Consultant with extensive experience in women's health, high-risk pregnancies, and gynaecological surgeries.</p>
+          </div>
+        </div>
+        <div class="doctor-card fade-in">
+          <div class="doctor-image" style="background: linear-gradient(135deg, #00897b, #26a69a);">
+            <i class="fas fa-user-md"></i>
+          </div>
+          <div class="doctor-info">
+            <h3>General Physician Team</h3>
+            <div class="specialty">General & Internal Medicine</div>
+            <p>Experienced physicians for general health, diabetology, endocrinology, and critical care management.</p>
+          </div>
+        </div>
+        <div class="doctor-card fade-in">
+          <div class="doctor-image" style="background: linear-gradient(135deg, #1565c0, #42a5f5);">
+            <i class="fas fa-user-md"></i>
+          </div>
+          <div class="doctor-info">
+            <h3>Orthopaedic Specialists</h3>
+            <div class="specialty">Orthopaedics, Spine & Trauma</div>
+            <p>Expert care for bone, joint, and spine conditions including trauma surgery with C-ARM guidance.</p>
+          </div>
+        </div>
+        <div class="doctor-card fade-in">
+          <div class="doctor-image" style="background: linear-gradient(135deg, #e65100, #ff9800);">
+            <i class="fas fa-user-md"></i>
+          </div>
+          <div class="doctor-info">
+            <h3>Neurosurgery Team</h3>
+            <div class="specialty">Neurosurgery</div>
+            <p>Advanced neurosurgical care for brain and spinal conditions.</p>
+          </div>
+        </div>
+        <div class="doctor-card fade-in">
+          <div class="doctor-image" style="background: linear-gradient(135deg, #ad1457, #ec407a);">
+            <i class="fas fa-user-md"></i>
+          </div>
+          <div class="doctor-info">
+            <h3>Paediatric Surgery Team</h3>
+            <div class="specialty">Paediatric Surgery</div>
+            <p>Specialized surgical care for infants and children.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Nursing Staff Section -->
+      <div class="section-header fade-in" style="margin-top: 60px;">
+        <span class="subtitle">Our Support Team</span>
+        <h2>Our Nursing Staff</h2>
+        <div class="divider"></div>
+      </div>
+      <div class="fade-in" style="max-width: 800px; margin: 0 auto; text-align: center;">
+        <p style="font-size: 1.05rem; line-height: 1.8; color: var(--text-medium);">
+          Our cooperative and trained nursing staff work alongside our doctors to ensure the best possible care for every patient. Praised by patients for their dedication, professionalism, and compassionate approach, our nursing team is an integral part of the Kailash Hospital family.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Banner -->
+  <section class="cta-banner">
+    <div class="container">
+      <div class="cta-content">
+        <div>
+          <h2>Need Medical Assistance?</h2>
+          <p>Our team is available 24/7 for emergencies. Don't hesitate to reach out.</p>
+        </div>
+        <div class="cta-buttons">
+          <a href="tel:+918601475620" class="btn btn-red"><i class="fas fa-phone-alt"></i> Call Now: +91 86014 75620</a>
+          <a href="contact.html" class="btn btn-green"><i class="fas fa-calendar-check"></i> Book Appointment</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-about">
+          <div class="logo">
+            <img src="images/logo.png" alt="Kailash Hospital">
+          </div>
+          <p>Kailash Multi Speciality Hospital & E.N.T. Center is a leading healthcare facility in Banda, providing comprehensive medical services with advanced technology and compassionate care.</p>
+          <div class="footer-social">
+            <a href="https://www.facebook.com/p/kailash-multi-speciality-hospital-and-ENT-centre-banda-100087263637911/" target="_blank" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://maps.app.goo.gl/jXzjiLtLHQtF7kyy6" target="_blank" aria-label="Google"><i class="fab fa-google"></i></a>
+            <a href="https://www.justdial.com/Banda/Kailash-Multi-Speciality-Hospital-Indra-Nagar-Gate-No-1-Indira-Nagar/9999PX519-X519-180310150033-A9S9_BZDET" target="_blank" aria-label="JustDial"><i class="fas fa-star"></i></a>
+          </div>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html"><i class="fas fa-chevron-right" style="font-size:0.7rem"></i> Home</a></li>
+            <li><a href="about.html"><i class="fas fa-chevron-right" style="font-size:0.7rem"></i> About Us</a></li>
+            <li><a href="services.html"><i class="fas fa-chevron-right" style="font-size:0.7rem"></i> Services</a></li>
+            <li><a href="ent-department.html"><i class="fas fa-chevron-right" style="font-size:0.7rem"></i> E.N.T. Department</a></li>
+            <li><a href="doctors.html"><i class="fas fa-chevron-right" style="font-size:0.7rem"></i> Doctors</a></li>
+            <li><a href="contact.html"><i class="fas fa-chevron-right" style="font-size:0.7rem"></i> Contact Us</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Our Services</h4>
+          <ul class="footer-links">
+            <li><a href="ent-department.html"><i class="fas fa-chevron-right" style="font-size:0.7rem"></i> E.N.T. Surgery</a></li>
+            <li><a href="services.html"><i class="fas fa-chevron-right" style="font-size:0.7rem"></i> Neurosurgery</a></li>
+            <li><a href="services.html"><i class="fas fa-chevron-right" style="font-size:0.7rem"></i> Orthopaedics</a></li>
+            <li><a href="services.html"><i class="fas fa-chevron-right" style="font-size:0.7rem"></i> Gynaecology</a></li>
+            <li><a href="services.html"><i class="fas fa-chevron-right" style="font-size:0.7rem"></i> Emergency & ICU</a></li>
+            <li><a href="services.html"><i class="fas fa-chevron-right" style="font-size:0.7rem"></i> Diagnostics</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact Info</h4>
+          <ul class="footer-contact">
+            <li>
+              <span class="icon"><i class="fas fa-map-marker-alt"></i></span>
+              <span>HIG-10, 01, Indra Nagar Gate No 1, Chilla Road, Banda, UP 210001</span>
+            </li>
+            <li>
+              <span class="icon"><i class="fas fa-phone-alt"></i></span>
+              <span><a href="tel:+918601475620">+91 86014 75620</a><br><a href="tel:+918543980975">+91 85439 80975</a></span>
+            </li>
+            <li>
+              <span class="icon"><i class="fas fa-envelope"></i></span>
+              <span><a href="mailto:kailshemphig10@gmail.com">kailshemphig10@gmail.com</a></span>
+            </li>
+            <li>
+              <span class="icon"><i class="fas fa-clock"></i></span>
+              <span>Emergency: 24/7<br>OPD: Mon–Sat, 10AM–2PM</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Kailash Multi Speciality Hospital & E.N.T. Center, Banda. All rights reserved.</p>
+        <div class="formerly-note">Continuing the trusted legacy of Mobuda Nursing Home with advanced technology.</div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp Float -->
+  <a href="https://wa.me/918601475620?text=Hello%2C%20I%20would%20like%20to%20book%20an%20appointment" class="whatsapp-float" target="_blank" aria-label="Chat on WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+  <!-- Scroll to Top -->
+  <button class="scroll-top" id="scrollTop" aria-label="Scroll to top">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
