@@ -5,9 +5,16 @@ services:
     ports:
       - "8085:80"
     restart: unless-stopped
+    networks:
+      - hospital_network
     healthcheck:
       test: ["CMD", "wget", "-qO-", "http://localhost/"]
       interval: 30s
       timeout: 3s
       start_period: 5s
       retries: 3
+
+networks:
+  hospital_network:
+    external: true
+    name: hospital-attendance-system_hospital_network
