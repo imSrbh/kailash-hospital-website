@@ -16,6 +16,7 @@ COPY doctors.html /usr/share/nginx/html/
 COPY contact.html /usr/share/nginx/html/
 COPY style.css /usr/share/nginx/html/
 COPY script.js /usr/share/nginx/html/
+COPY translations.js /usr/share/nginx/html/
 COPY images/ /usr/share/nginx/html/images/
 
 # Healthcheck
